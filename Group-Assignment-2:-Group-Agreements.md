@@ -1,0 +1,1 @@
+This was the second assignment we needed to perform as a group. [Here is a link](https://docs.google.com/a/uw.edu/document/d/1BajDa3eDZsoZyKSNwog9B2oFJ_492_e4AtndZHxTzJE/edit?usp=sharing) to that document in the google drive.
