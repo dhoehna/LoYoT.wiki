@@ -1,3 +1,5 @@
+[Here is a link](https://docs.google.com/document/d/1LgxeRihhMTxN1EuPE_42hTgKWM7jVWcDlnaP8QIJCOU/edit#heading=h.ig8rigp8sgo8) to our start on the assignment!
+
 Application source code
 * Accessed on the web (in a separate static branch of your code repository)
 
