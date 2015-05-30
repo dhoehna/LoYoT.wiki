@@ -1,0 +1,1 @@
+Our LCO was the first assignment for this project. [Here is a link](https://drive.google.com/a/uw.edu/file/d/0BwoUo7REqX-UeDRuLTFQaF9VTnM/view?usp=sharing) to that document in the google drive.
