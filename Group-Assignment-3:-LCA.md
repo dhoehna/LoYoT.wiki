@@ -1,0 +1,1 @@
+The LCA was the third group assignment we had for this project. [Here is a link](https://docs.google.com/a/uw.edu/document/d/1pbEoqP6eskH8OtF1kzs9YDAseDP9ooLFIcCk5QRLG10/edit?usp=sharing) to that file in our google drive.
