@@ -1,5 +1,3 @@
-# Project Release
-
 End User documentation
 * What does your target audience need to know (and do) to use your product?
 * Keep it brief, possibly as part of the application itself (e.g., the “About” menu).
